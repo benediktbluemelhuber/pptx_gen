@@ -1,0 +1,48 @@
+[
+  {
+    "id": "input_s0_0149b2",
+    "source_pptx": "input.pptx",
+    "slide_index": 0,
+    "tags": [
+      "analysis",
+      "executive",
+      "presentation",
+      "results",
+      "strategy",
+      "summary",
+      "title"
+    ],
+    "description": "This template is ideal for presenting categorized action items and their outcomes, highlighting cause-effect relationships."
+  },
+  {
+    "id": "input2_s0_2f999d",
+    "source_pptx": "input2.pptx",
+    "slide_index": 0,
+    "tags": [
+      "analysis",
+      "business",
+      "executive",
+      "strategy",
+      "summary",
+      "swot",
+      "title"
+    ],
+    "description": "Ideal for presenting SWOT analyses, highlighting strengths, weaknesses, opportunities, and threats in a structured format."
+  },
+  {
+    "id": "input2_s0_cd115f",
+    "source_pptx": "input2.pptx",
+    "slide_index": 0,
+    "tags": [
+      "analysis",
+      "business",
+      "executive",
+      "presentation",
+      "strategy",
+      "summary",
+      "swot",
+      "title"
+    ],
+    "description": "Ideal for presenting SWOT analyses, highlighting strengths, weaknesses, opportunities, and threats in a concise format."
+  }
+]
